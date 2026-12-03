@@ -20,8 +20,6 @@ Què ha canviat? Ara ja no ets un becari, que bàsicament es dedica a aprendre i
 
 Aquí comença el teu camí com a júnior!
 
-
-
 ## Tasques a realitzar
 
 - Tasca 1:  [Gestió del projecte amb metodologia Kanban](./activitats/Tasca01-Kanban.md)
